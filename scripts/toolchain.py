@@ -59,7 +59,7 @@ def hugo_bin(version: str) -> Path:
         BIN_DIR.mkdir(parents=True, exist_ok=True)
         path.write_bytes(tar.extractfile(member).read())
     path.chmod(0o755)
-    print(f"installed {path}")
+    print(f"installed {path}", file=sys.stderr)   # stdout carries only the path: `bin` is read by $(…)
     return path
 
 

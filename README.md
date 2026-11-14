@@ -28,6 +28,7 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash 
 nvm install --lts
 npm install -g pnpm
 pnpm install
+sudo apt install golang-go   # Hugo fetches the theme's modules with Go
 ```
 
 pnpm's « Ignored build scripts: @parcel/watcher » is harmless: only Tailwind's `--watch` mode uses it, and Hugo does

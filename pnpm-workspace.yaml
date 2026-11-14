@@ -1,0 +1,2 @@
+allowBuilds:
+  '@parcel/watcher': false   # only Tailwind's --watch uses it; Hugo does not
