@@ -1,2 +1,4 @@
+# pnpm 11+ reads its settings here only (.npmrc keeps auth and registry): node-linker=hoisted there is ignored.
+nodeLinker: hoisted   # real files in node_modules/.bin: Hugo runs tailwindcss only if it is a Node.js script
 allowBuilds:
   '@parcel/watcher': false   # only Tailwind's --watch uses it; Hugo does not
