@@ -18,6 +18,21 @@ every push to `master`.
 | Hugo version | `hugoblox.yaml` (`build.hugo_version`), read by the workflow too |
 | Deployment | `.github/workflows/hugo.yml` |
 
+## New machine
+
+`node_modules/`, `public/` and `resources/` are generated on each machine. Once per machine:
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash   # nvm, in your home, no sudo
+# open a new terminal, then:
+nvm install --lts
+npm install -g pnpm
+pnpm install
+```
+
+pnpm's « Ignored build scripts: @parcel/watcher » is harmless: only Tailwind's `--watch` mode uses it, and Hugo does
+not run that mode. Hugo itself is downloaded on the first preview (below).
+
 ## Local preview and updates
 
 Needs Node 22+ and pnpm. Hugo is downloaded by `scripts/toolchain.py`, at the version `hugoblox.yaml` names, so the
