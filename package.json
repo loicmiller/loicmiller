@@ -9,9 +9,9 @@
     "build": "hugo --minify && pagefind --site public"
   },
   "dependencies": {
-    "@tailwindcss/cli": "^4.3.3",
+    "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "pagefind": "^1.5.2",
-    "tailwindcss": "^4.3.3"
+    "pagefind": "^1.6.0",
+    "tailwindcss": "^4.3.5"
   }
 }
