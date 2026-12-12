@@ -28,7 +28,7 @@ sections:
         | Advanced Databases                     | CentraleSupélec          | 1A    | 4.5h    | 3h       | 12h   |
         | Introduction to Computer Networks      | CentraleSupélec          | 1A    |         | 6h       | 16.5h |
         | Introduction to Technical Project      | CentraleSupélec          | 1A    |         | 18h      |       |
-        | Networks and Security                  | CentraleSupélec          | 1A    |         | 3h       | 3h    |
+        | Networks and Security                  | CentraleSupélec          | 1A    |         | 3h       | 6h    |
         | Creating for a World in Transition     | CentraleSupélec          | 1A    |         | 3h       |       |
         | Install Party                          | CentraleSupélec          | 1A    |         | 3h       |       |
 
@@ -41,6 +41,7 @@ sections:
         | Group project             | CentraleSupélec | 3A    | 15h   |
         | Professional contract     | CentraleSupélec | 3A    | 12h   |
         | Apprentice                | CentraleSupélec | 2A    | 12h   |
+        | Apprentice                | CentraleSupélec | 1A    | 12h   |
 
         ---
 
